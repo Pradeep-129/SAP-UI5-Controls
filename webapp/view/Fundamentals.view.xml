@@ -1,0 +1,20 @@
+<mvc:View
+    controllerName="com.name.project2.project2.controller.Fundamentals"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="SAP UI5">
+        <content> 
+        <VBox id="_IDGenVBox" >
+
+
+<Text id="text1" text=" Pradeep Babu " class = "sapUiSmallMarginTop" />  
+<Text id="About" text=" Final year at CIET " level = "H2" class = "sapUiSmallMarginTop" />   
+<Text id="text2" text=" From Electronics and Communication Engineering department " class = "sapUiSmallMarginTop" />  
+
+       </VBox>  
+    </content>
+    
+    </Page>
+
+</mvc:View>
